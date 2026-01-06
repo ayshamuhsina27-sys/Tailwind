@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <title>Netflix Homepage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white ">
+
+  <header class="flex items-center justify-between p-6 absolute top-0 left-0 right-0 z-10">
+    <p class="text-3xl font-bold text-red-600">NETFLIX</p>
+    <button class="text-white py-2 px-4 rounded-lg bg-red-600">Sign In</button>
+  </header>
+
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('background.jpg');">
+    <div class="absolute top-0 left-0 right-0 bottom-0 bg-black opacity-50"></div>
+    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center text-white">
+      <h1 class="text-6xl font-bold">Unlimited Movies, TV Shows, and More</h1>
+      <p class="text-2xl mt-4">Watch anywhere. Cancel anytime.</p>
+      <p1 class="text-2xl mt-4">Ready to watch? Enter your email to create or restart your membership</p1>
+      <input type="email" placeholder="Email Address" class="flex-1 px-4 py-3 rounded bg-black/70 border bg-gray-100 focus:outline-none"/>
+      <button class="bg-red-600 py-2 px-6 text-xl mt-6 rounded">Get Started</button>
+    </div>
+  </section>
+
+  <section class="px-6 py-10">
+    <h2 class="text-4xl font-bold mb-6">Trending Now</h2>
+    <div class="flex overflow-x-scroll space-x-6">
+      <div class="w-40 h-60 bg-gray-800 rounded-lg">
+        <img src="" alt="Movie 1" class="w-full h-full object-cover rounded-t-lg"/>
+      </div>
+      <div class="w-40 h-60 bg-gray-800 rounded-lg">
+        <img src="" alt="Movie 2" class="w-full h-full object-cover rounded-t-lg"/>
+      </div>
+      <div class="w-40 h-60 bg-gray-800 rounded-lg">
+        <img src="" alt="Movie 3" class="w-full h-full object-cover rounded-t-lg"/>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black-900 p-6 mt-10">
+    <div class="text-center text-gray-400 text-sm">
+      <p>© 2025 Netflix, Inc. All Rights Reserved.</p>
+    </div>
+  </footer>
+  
+</body>
+</html>
